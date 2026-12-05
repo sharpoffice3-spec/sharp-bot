@@ -14,7 +14,8 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemove
 
 
-# ========== НАСТРОЙКИ ==========
+# ========== НАСТРОЙКИ ========== 
+reader = easyocr.Reader(['ru', 'en'], gpu=False, verbose=False)
 TOKEN = os.getenv("TOKEN")
 
 PRICES = {
@@ -37,9 +38,7 @@ MIN_PRICE_OTHER = 7000
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
-print("Загружаю OCR...")
-reader = easyocr.Reader(["ru", "en"], gpu=False)
-print("OCR готов!")
+
 
 
 # ========== СОСТОЯНИЯ ==========
@@ -538,3 +537,8 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+
+
+
+
