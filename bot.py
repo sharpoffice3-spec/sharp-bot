@@ -16,7 +16,7 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemo
 
 # ========== НАСТРОЙКИ ========== 
 reader = easyocr.Reader(['ru', 'en'], gpu=False, verbose=False, download_enabled=True, model_storage_directory='./')
-TOKEN = os.getenv("TOKEN")
+TOKEN = "9129110708:AAGQmbkWDz4bM9hz2qqL85BY4V2nDtdrndQ"
 
 PRICES = {
     "1": {"name": "Classic", "price": 400},
